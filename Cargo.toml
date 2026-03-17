@@ -1,0 +1,10 @@
+[package]
+name = "serial_monitor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serialport = "4"
+regex = "1"
+chrono = "0.4"
+clap = { version = "4", features = ["derive"] }
